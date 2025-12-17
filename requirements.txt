@@ -1,0 +1,11 @@
+# Core GUI and scientific stack
+PyQt6>=6.6
+numpy>=1.24
+matplotlib>=3.7
+scipy>=1.10
+
+# Optional charting (PyQt6.QtChart is part of some PyQt distros)
+# PyQt6-Charts may be bundled; if missing, charts are disabled gracefully.
+
+# Optional commercial solver (install only if you have Gurobi)
+# gurobipy>=11.0  # Uncomment if Gurobi is available in your environment
